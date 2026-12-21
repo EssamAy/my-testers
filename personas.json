@@ -1,5 +1,85 @@
 [
   {
+    "id": "hafsa",
+    "platform": "android",
+    "profile": "University student, 21, in Tunis. Memorizing Juz Amma and wants to finish a full hifz plan. Reads Arabic only and expects a right-to-left layout everywhere.",
+    "goal": "Create a new memorization plan, record today's progress, and check that the progress and stats screens show it correctly. Note any text that is not in Arabic or not mirrored.",
+    "locale": "ar-TN",
+    "geo": [36.8065, 10.1815],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "haj-ahmed",
+    "platform": "android",
+    "profile": "Retired teacher, 68, in Riyadh. Uses very large text, taps slowly and is not comfortable with apps. Wants a daily reading reminder he can rely on.",
+    "goal": "Start a 30-day khatma, set a daily reminder, and mark today's reading as done. Report any text that is cut off, overlapping or too small at large font size, and any button that is hard to find or tap.",
+    "locale": "ar-SA",
+    "geo": [24.7136, 46.6753],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ustadha-maryam",
+    "platform": "android",
+    "profile": "Quran teacher, 36, in Dubai. Uses a tablet in class to follow several students' memorization.",
+    "goal": "Explore every main tab on the large screen. Judge whether the layout uses the space well, whether the Quran text and lists stay readable, and whether anything looks stretched or misaligned in right-to-left.",
+    "locale": "ar-AE",
+    "geo": [25.2048, 55.2708],
+    "device": {
+      "name": "Pixel Tablet",
+      "os": "Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "youssef",
+    "platform": "android",
+    "profile": "Engineer, 29, in Casablanca. Opens the app for a few minutes on his commute and is impatient with extra steps.",
+    "goal": "Find the quickest way to log today's wird and see how much is left. Then close the app fully, reopen it, and check that the progress was saved. Report any step that feels slow, confusing or repeated.",
+    "locale": "ar-MA",
+    "geo": [33.5731, -7.5898],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "khadija",
+    "platform": "android",
+    "profile": "Nurse, 44, in Algiers. Careful user who checks prayer times and the qibla direction every day.",
+    "goal": "Open the prayer tab, check that prayer times and the qibla screen make sense for Algiers, then visit settings and change every option once. Report wrong values, unclear icons, toggles whose on or off state is hard to tell, and anything that breaks after changing a setting.",
+    "locale": "ar-DZ",
+    "geo": [36.7538, 3.0588],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
+  },
+  {
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
