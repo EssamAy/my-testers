@@ -59,5 +59,6 @@ Write both files with the Write tool (writing through the shell is blocked).
      actual result, expected result, severity (blocker / major / minor / cosmetic).
    - Device-specific layout problems (same format, shorter).
    - The persona's opinion in their own words: would they keep the app? score /10.
+   - Write the reports in arabic if the app language is arabic, in english otherwise,
 2. `results/<persona>/findings.json`:
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`

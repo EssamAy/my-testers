@@ -1,4 +1,118 @@
 [
+    {
+    "id": "sami",
+    "platform": "android",
+    "profile": "Bank clerk, 34, in Tunis. Paid monthly in Tunisian dinars and wants to see where his salary goes. Reads Arabic and expects a right-to-left layout.",
+    "goal": "Set up the app from scratch, add this month's salary as income, then add at least eight expenses in different categories (rent, food, transport, phone). Check that totals, the remaining balance and the category breakdown are correct, and that amounts with three decimals (dinar millimes) are handled. Write the whole report in Arabic.",
+    "locale": "ar-TN",
+    "geo": [
+      36.8065,
+      10.1815
+    ],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "noura",
+    "platform": "android",
+    "profile": "Mother of three, 41, in Riyadh. Manages the family budget in Saudi riyals and types numbers with the Arabic keyboard (Eastern Arabic digits).",
+    "goal": "Create a monthly budget for groceries and school costs, add expenses until one category goes over budget, and check how the app warns about it. Enter some amounts with Eastern Arabic digits (١٢٣) and check they are accepted and shown correctly. Write the whole report in Arabic.",
+    "locale": "ar-SA",
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "haj-mahmoud",
+    "platform": "android",
+    "profile": "Retired shop owner, 67, in Cairo. Uses very large text and is careful with money, but not with apps.",
+    "goal": "Add a few daily expenses in Egyptian pounds, then find out how much he spent this week and this month. Report any number, label or button that is cut off, overlapping or too small at large font size, and any step that is confusing. Try to edit and then delete one wrong expense. Write the whole report in Arabic.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "emily",
+    "platform": "android",
+    "profile": "Freelance designer, 29, in London. Has irregular income from several clients and pays a few subscriptions every month.",
+    "goal": "Add income from three different clients on different dates, set up recurring expenses for rent and two subscriptions, and check that they appear on the right dates. Check the monthly report and whether amounts in pounds are formatted correctly. Write the report in English.",
+    "locale": "en-GB",
+    "geo": [
+      51.5074,
+      -0.1278
+    ],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "jake",
+    "platform": "android",
+    "profile": "College student, 20, in Chicago. Impatient, taps fast and makes typos. Wants to track small daily spending quickly.",
+    "goal": "Log ten small expenses as fast as possible. Try odd inputs: an empty amount, zero, a negative number, a very large number, letters, and many decimal places. Report anything accepted that should not be, any crash, and any total that becomes wrong. Write the report in English.",
+    "locale": "en-US",
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "priya",
+    "platform": "android",
+    "profile": "Small-business owner, 38, in Dubai. Uses a tablet to review her household budget at the end of each month and reads English.",
+    "goal": "Explore every main screen on the large screen, especially charts and reports. Judge whether the layout uses the space well, whether charts are readable and match the numbers, and whether switching the app language to Arabic and back keeps all data and amounts correct. Write the report in English.",
+    "locale": "en-AE",
+    "geo": [
+      25.2048,
+      55.2708
+    ],
+    "device": {
+      "name": "Pixel Tablet",
+      "os": "Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
   {
     "id": "hafsa",
     "platform": "android",
