@@ -1,14 +1,379 @@
 [
-    {
+  {
+    "id": "hamza",
+    "platform": "android",
+    "profile": "Office worker, 32, in Tunis. Complete beginner who wants a short daily habit. Reads Arabic and expects a right-to-left layout.",
+    "goal": "Go through onboarding as a beginner (goal: daily habit), choosing the man character and answering no to the safety question. Check that you reach today's workout within 60 seconds and that no subscription screen appears before the first workout. Complete the whole first workout with the player and check the end screen. Report any exercise name or text that is not in Arabic. Never complete a purchase. Write the whole report in Arabic.",
+    "locale": "ar-TN",
+    "geo": [36.8065, 10.1815],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "asmaa",
+    "platform": "android",
+    "profile": "Teacher, 29, in Jeddah. Pregnant, and careful about which exercises are safe. Types with the Arabic keyboard.",
+    "goal": "Go through onboarding choosing the woman character and answer yes to the safety question (pregnancy). Check that a clear recommendation to consult a doctor appears before starting. Then create a custom workout and search the exercise library in Arabic with and without diacritics and with different forms of alef and ta marbuta (such as تمدد and تَمَدُّد), and check the results are the same. Never complete a purchase. Write the whole report in Arabic.",
+    "locale": "ar-SA",
+    "geo": [21.4858, 39.1925],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "haj-omar",
+    "platform": "android",
+    "profile": "Retired engineer, 66, in Alexandria. Uses very large text, moves slowly and wants gentle exercise.",
+    "goal": "Open a day's details, read the explanation of two exercises (steps, breathing, common mistakes, easier alternative), swap one exercise for an easier one, then start the workout. Use pause, the +20 seconds rest button and skip. Report any label, timer or button that is cut off, overlapping or too small at large font size, and any step that is confusing. Never complete a purchase. Write the whole report in Arabic.",
+    "locale": "ar-EG",
+    "geo": [31.2001, 29.9187],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "chris",
+    "platform": "android",
+    "profile": "Product manager, 37, in Seattle. Suspicious of subscription tricks and reads every paywall carefully.",
+    "goal": "Complete three short workouts and check that the subscription screen appears once after the third. On that screen, check that the full price, trial length and first charge date are clear above the button, that a close button is visible immediately, and that Restore purchases is there. Tap a locked Discover session and check the lock was visible before tapping. Report any fake reviews, fake countdowns or misleading claims. Never complete a purchase. Write the report in English.",
+    "locale": "en-US",
+    "geo": [47.6062, -122.3321],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "nadia",
+    "platform": "android",
+    "profile": "Accountant, 42, in Birmingham. Wants to track her weight without feeling judged.",
+    "goal": "Open the report, expand the optional weight log and add a few entries on different dates. Set a goal weight: enter a height, then try a goal that would put BMI below 18.5 and check that the app refuses it politely, then set a reasonable one. Check that no judging colours are used. Turn on hiding calories in settings and check calories disappear everywhere. Never complete a purchase. Write the report in English.",
+    "locale": "en-GB",
+    "geo": [52.4862, -1.8904],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "lucie",
+    "platform": "android",
+    "profile": "Nurse, 31, in Lyon. Exercises at odd hours and is often interrupted. Reads French.",
+    "goal": "Start a timed workout in French, lock the screen for 30 seconds and unlock it, then leave the app and come back, and check that the timer stayed accurate. Close the app fully mid-workout, reopen it and check it offers to continue where you stopped. Check French labels for missing translations or text that is cut off. Never complete a purchase. Write the report in French.",
+    "locale": "fr-FR",
+    "geo": [45.764, 4.8357],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "yanis",
+    "platform": "android",
+    "profile": "Student, 23, in Brussels. Uses a tablet propped on the floor during workouts. Reads French.",
+    "goal": "Explore all four tabs on the large screen in French. Check the day list with phases and rest days, the muscle map in day details, and the Discover filters by area, section, level and duration. Start a workout with rotation locked and check the layout. Judge whether the tablet layout uses the space well. Never complete a purchase. Write the report in French.",
+    "locale": "fr-BE",
+    "geo": [50.8503, 4.3517],
+    "device": {
+      "name": "Pixel Tablet",
+      "os": "Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "carmen",
+    "platform": "android",
+    "profile": "Physiotherapist, 45, in Seville. Checks that streaks and progress are counted fairly. Reads Spanish.",
+    "goal": "Complete a workout but stop after about 80% of the exercises and check whether the day counts as complete. Check the report's week view starts on Monday by default and can be changed, that a planned rest day does not break the streak, and that the session history is correct. Switch the program and back, and check the previous progress was kept. Never complete a purchase. Write the report in Spanish.",
+    "locale": "es-ES",
+    "geo": [37.3891, -5.9845],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "diego",
+    "platform": "android",
+    "profile": "Delivery rider, 27, in Buenos Aires. Often has no mobile data and trains in short breaks. Reads Spanish.",
+    "goal": "Turn on airplane mode, then use the whole app offline: start and finish a workout, filter Discover sessions under 10 minutes, and build a custom workout ordered by drag and drop with your own durations and rest. Check that everything works without internet and is saved after closing the app. Check Spanish labels for missing translations or text that is cut off. Never complete a purchase. Write the report in Spanish.",
+    "locale": "es-AR",
+    "geo": [-34.6037, -58.3816],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "salma",
+    "platform": "android",
+    "profile": "Office worker, 30, in Tunis. Forgets to drink during long work days. Reads Arabic and expects a right-to-left layout.",
+    "goal": "Set up the app from scratch with her weight and activity level, check the daily water goal it suggests, then log at least six drinks with different cup sizes. Check that the progress ring, the remaining amount and the day's history are correct, and that everything is mirrored right to left. Write the whole report in Arabic.",
+    "locale": "ar-TN",
+    "geo": [36.8065, 10.1815],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "haj-bashir",
+    "platform": "android",
+    "profile": "Retired teacher, 70, in Amman. His doctor told him to drink more water. Uses very large text and taps slowly.",
+    "goal": "Turn on drink reminders every two hours and set quiet hours at night, then log a few glasses of water. Report any label, number or button that is cut off, overlapping or too small at large font size, and any step that is confusing. Try to undo a drink logged by mistake. Write the whole report in Arabic.",
+    "locale": "ar-JO",
+    "geo": [31.9454, 35.9284],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.5,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "olivia",
+    "platform": "android",
+    "profile": "Nurse on rotating shifts, 34, in Brisbane. Often drinks after midnight and wants her streak to stay accurate.",
+    "goal": "Log drinks across the day, then check how the app treats a new day: when does the counter reset, and does a drink logged just after midnight count for the right day? Open the weekly and monthly history and check the charts match the logged amounts. Write the report in English.",
+    "locale": "en-AU",
+    "geo": [-27.4698, 153.0251],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "marcus",
+    "platform": "android",
+    "profile": "Amateur runner, 26, in Denver. Uses fluid ounces and taps fast.",
+    "goal": "Switch the units to fluid ounces if possible, create a custom bottle size, log drinks with it, then switch back to millilitres and check every amount converts correctly. Try odd inputs for a custom size: zero, a negative number, a huge number and letters. Report anything accepted that should not be. Write the report in English.",
+    "locale": "en-US",
+    "geo": [39.7392, -104.9903],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "camille",
+    "platform": "android",
+    "profile": "Graphic designer, 28, in Paris. Reads French only and notices untranslated or badly cut text.",
+    "goal": "Go through setup and every main screen in French. Report any text still in English, any longer French label that is cut off or wraps badly, and any amount not written the French way (comma for decimals, such as 1,5 L). Log a few drinks and check the totals. Write the report in French.",
+    "locale": "fr-FR",
+    "geo": [48.8566, 2.3522],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "etienne",
+    "platform": "android",
+    "profile": "Teacher, 45, in Montreal. Uses a tablet at home and a larger text size.",
+    "goal": "Explore every main screen on the large screen in French, especially history and statistics. Judge whether the layout uses the space well and the charts are readable. Change the daily goal manually and check that progress and history update. Write the report in French.",
+    "locale": "fr-CA",
+    "geo": [45.5017, -73.5673],
+    "device": {
+      "name": "Pixel Tablet",
+      "os": "Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "valentina",
+    "platform": "android",
+    "profile": "University student, 21, in Mexico City. Reads Spanish and wants a quick way to log water between classes.",
+    "goal": "Find the fastest way to log a glass of water, log several, then close the app fully, reopen it and check that everything was saved. Report any text still in English, any Spanish label that is cut off, and any amount not written with a decimal comma or point as expected for Mexico. Write the report in Spanish.",
+    "locale": "es-MX",
+    "geo": [19.4326, -99.1332],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "javier",
+    "platform": "android",
+    "profile": "Accountant, 52, in Madrid. Careful user who checks every setting.",
+    "goal": "Visit settings and change every option once (units, goal, reminders, theme, language), then check that nothing breaks and logged data stays correct after each change. Switch the app language to Arabic and back to Spanish, and check the layout and amounts. Write the report in Spanish.",
+    "locale": "es-ES",
+    "geo": [40.4168, -3.7038],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "rania",
+    "platform": "android",
+    "profile": "First-time mother, 27, in Tunis. Her baby is 3 weeks old. Tired, uses the phone with one hand at night, reads Arabic and expects a right-to-left layout.",
+    "goal": "Create a baby profile with a birth date three weeks ago, then log several breastfeeds (left and right side, with start and end times), two diaper changes and a nap. Check that the timeline, the time since the last feed and the daily totals are correct. Report anything hard to do with one hand or in dark mode. Write the whole report in Arabic.",
+    "locale": "ar-TN",
+    "geo": [36.8065, 10.1815],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "fatima",
+    "platform": "android",
+    "profile": "Mother of twins, 33, in Riyadh. Tracks both babies and types numbers with the Arabic keyboard (Eastern Arabic digits).",
+    "goal": "Add two baby profiles, then log bottle feeds in ml and a weight measurement for each. Switch between the two babies several times and check that every entry stays with the right baby. Enter some amounts with Eastern Arabic digits (١٢٠) and check they are accepted. Write the whole report in Arabic.",
+    "locale": "ar-SA",
+    "geo": [24.7136, 46.6753],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "teta-samia",
+    "platform": "android",
+    "profile": "Grandmother, 62, in Cairo. Looks after her 8-month-old grandson during the day. Uses very large text and is not confident with apps.",
+    "goal": "Find the baby's vaccination schedule and mark one vaccine as given, then add a weight and height measurement and open the growth chart. Report any label, number or button that is cut off, overlapping or too small at large font size, and any step that is confusing. Write the whole report in Arabic.",
+    "locale": "ar-EG",
+    "geo": [30.0444, 31.2357],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sarah",
+    "platform": "android",
+    "profile": "Nurse, 31, in Manchester. Her daughter is 4 months old. Careful with numbers and wants growth charts she can show the health visitor.",
+    "goal": "Add five weight, length and head circumference measurements spread over four months, then open the growth charts. Check that the points appear on the right dates and ages, and that the chart and the numbers agree. Try entering a clearly impossible value (such as 40 kg) and report whether the app accepts it. Write the report in English.",
+    "locale": "en-GB",
+    "geo": [53.4808, -2.2426],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mike",
+    "platform": "android",
+    "profile": "Father, 35, in Houston. Shares night shifts with his partner, uses pounds and inches, and taps fast.",
+    "goal": "Switch the units to pounds and inches if the app allows it, log a weight and a length, then switch back to metric and check the values convert correctly. Start a sleep timer, leave the app, come back and stop it, and check the recorded duration. Write the report in English.",
+    "locale": "en-US",
+    "geo": [29.7604, -95.3698],
+    "device": {
+      "name": "Pixel 6",
+      "os": "Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "dalia",
+    "platform": "android",
+    "profile": "Pediatric clinic receptionist, 39, in Dubai. Bilingual, uses a tablet and switches between English and Arabic.",
+    "goal": "Explore every main screen on the large screen, especially the timeline, milestones and growth charts. Judge whether the layout uses the space well and charts are readable. Switch the app language to Arabic and back, and check that all data, dates and units stay correct and that the layout mirrors properly. Write the report in English.",
+    "locale": "en-AE",
+    "geo": [25.2048, 55.2708],
+    "device": {
+      "name": "Pixel Tablet",
+      "os": "Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
     "id": "sami",
     "platform": "android",
     "profile": "Bank clerk, 34, in Tunis. Paid monthly in Tunisian dinars and wants to see where his salary goes. Reads Arabic and expects a right-to-left layout.",
     "goal": "Set up the app from scratch, add this month's salary as income, then add at least eight expenses in different categories (rent, food, transport, phone). Check that totals, the remaining balance and the category breakdown are correct, and that amounts with three decimals (dinar millimes) are handled. Write the whole report in Arabic.",
     "locale": "ar-TN",
-    "geo": [
-      36.8065,
-      10.1815
-    ],
+    "geo": [36.8065, 10.1815],
     "device": {
       "name": "Pixel 6",
       "os": "Android 13",
@@ -24,10 +389,7 @@
     "profile": "Mother of three, 41, in Riyadh. Manages the family budget in Saudi riyals and types numbers with the Arabic keyboard (Eastern Arabic digits).",
     "goal": "Create a monthly budget for groceries and school costs, add expenses until one category goes over budget, and check how the app warns about it. Enter some amounts with Eastern Arabic digits (١٢٣) and check they are accepted and shown correctly. Write the whole report in Arabic.",
     "locale": "ar-SA",
-    "geo": [
-      24.7136,
-      46.6753
-    ],
+    "geo": [24.7136, 46.6753],
     "device": {
       "name": "Pixel 6",
       "os": "Android 13",
@@ -43,10 +405,7 @@
     "profile": "Retired shop owner, 67, in Cairo. Uses very large text and is careful with money, but not with apps.",
     "goal": "Add a few daily expenses in Egyptian pounds, then find out how much he spent this week and this month. Report any number, label or button that is cut off, overlapping or too small at large font size, and any step that is confusing. Try to edit and then delete one wrong expense. Write the whole report in Arabic.",
     "locale": "ar-EG",
-    "geo": [
-      30.0444,
-      31.2357
-    ],
+    "geo": [30.0444, 31.2357],
     "device": {
       "name": "Pixel 6",
       "os": "Android 14",
@@ -62,10 +421,7 @@
     "profile": "Freelance designer, 29, in London. Has irregular income from several clients and pays a few subscriptions every month.",
     "goal": "Add income from three different clients on different dates, set up recurring expenses for rent and two subscriptions, and check that they appear on the right dates. Check the monthly report and whether amounts in pounds are formatted correctly. Write the report in English.",
     "locale": "en-GB",
-    "geo": [
-      51.5074,
-      -0.1278
-    ],
+    "geo": [51.5074, -0.1278],
     "device": {
       "name": "Pixel 6",
       "os": "Android 14",
@@ -81,10 +437,7 @@
     "profile": "College student, 20, in Chicago. Impatient, taps fast and makes typos. Wants to track small daily spending quickly.",
     "goal": "Log ten small expenses as fast as possible. Try odd inputs: an empty amount, zero, a negative number, a very large number, letters, and many decimal places. Report anything accepted that should not be, any crash, and any total that becomes wrong. Write the report in English.",
     "locale": "en-US",
-    "geo": [
-      41.8781,
-      -87.6298
-    ],
+    "geo": [41.8781, -87.6298],
     "device": {
       "name": "Pixel 6",
       "os": "Android 13",
@@ -100,10 +453,7 @@
     "profile": "Small-business owner, 38, in Dubai. Uses a tablet to review her household budget at the end of each month and reads English.",
     "goal": "Explore every main screen on the large screen, especially charts and reports. Judge whether the layout uses the space well, whether charts are readable and match the numbers, and whether switching the app language to Arabic and back keeps all data and amounts correct. Write the report in English.",
     "locale": "en-AE",
-    "geo": [
-      25.2048,
-      55.2708
-    ],
+    "geo": [25.2048, 55.2708],
     "device": {
       "name": "Pixel Tablet",
       "os": "Android 14",
@@ -200,7 +550,13 @@
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "malik",
@@ -209,7 +565,13 @@
     "goal": "Reach the main feature as fast as possible, skipping optional steps.",
     "locale": "en-US",
     "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "layla",
@@ -218,7 +580,13 @@
     "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
     "locale": "ar-EG",
     "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "kenji",
@@ -227,7 +595,14 @@
     "goal": "Finish the main task in short sessions, leaving the app and coming back.",
     "locale": "ja-JP",
     "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
     "id": "grace",
@@ -236,7 +611,14 @@
     "goal": "Read every screen and complete one task without zooming.",
     "locale": "en-US",
     "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "lucia",
@@ -245,7 +627,13 @@
     "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
     "locale": "es-ES",
     "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "ravi",
@@ -254,7 +642,13 @@
     "goal": "Understand what the app is for and finish one task without English.",
     "locale": "hi-IN",
     "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "olga",
@@ -263,7 +657,13 @@
     "goal": "Go through every settings screen and check that each label fits.",
     "locale": "ru-RU",
     "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "felipe",
@@ -272,7 +672,14 @@
     "goal": "Get to the main feature as fast as possible and use it twice in a row.",
     "locale": "pt-BR",
     "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
     "id": "mehmet",
@@ -281,7 +688,13 @@
     "goal": "Fill every text field with Turkish characters, emoji and very long text.",
     "locale": "tr-TR",
     "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "clara",
@@ -290,7 +703,12 @@
     "goal": "Explore the app and judge whether it is worth paying for.",
     "locale": "fr-FR",
     "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "jonas",
@@ -299,7 +717,12 @@
     "goal": "Complete the main task, then try to break it with odd inputs.",
     "locale": "de-DE",
     "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
   },
   {
     "id": "noah",
@@ -308,7 +731,12 @@
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
     "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "yuki",
@@ -317,7 +745,12 @@
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
     "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   },
   {
     "id": "amira",
@@ -326,7 +759,12 @@
     "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
     "locale": "ar-SA",
     "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "mateo",
@@ -335,7 +773,12 @@
     "goal": "Use the main feature, leave the app in the middle of it, then come back.",
     "locale": "es-MX",
     "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "sven",
@@ -344,7 +787,14 @@
     "goal": "Complete one task: every button must stay readable and reachable.",
     "locale": "sv-SE",
     "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "giulia",
@@ -353,7 +803,12 @@
     "goal": "Read every screen, including the fine print, and check that no text is cut off.",
     "locale": "it-IT",
     "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
   },
   {
     "id": "minjun",
@@ -362,7 +817,12 @@
     "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
     "locale": "ko-KR",
     "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
   },
   {
     "id": "wei",
@@ -371,7 +831,12 @@
     "goal": "Complete the main task and check translations, dates and number formats.",
     "locale": "zh-CN",
     "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "tom",
@@ -380,7 +845,11 @@
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
     "id": "amelie",
@@ -389,7 +858,11 @@
     "goal": "Understand the main offer and compare the options before deciding.",
     "locale": "fr-FR",
     "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
   },
   {
     "id": "lena",
@@ -398,7 +871,12 @@
     "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
     "locale": "de-DE",
     "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
   },
   {
     "id": "arjun",
@@ -407,6 +885,11 @@
     "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
   }
 ]
